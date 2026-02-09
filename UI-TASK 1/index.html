@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaccination Consent Form</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <header class="Hospital-header">
+            <div class="header-content">
+                <img src="./assets/Hospital_logo.png" alt="Health City Hospital Logo" class="logo"><span>
+                    <div class="hospital-name">
+                        <span>
+                            <h2 class="health-container">HEALTH CITY</h2>
+                            <h1 class="hospital-container">HOSPITAL</h1>
+                    </div>
+                </span>
+            </div>
+
+            <div class="consent-form">
+                <h1>Vaccination Consent Form</h1>
+            </div>
+            <div class="patient-info">
+                <h2>Patient Information</h2>
+        </header>
+        <div class="form-content">
+            <form action="#">
+                <div class="main-container">
+                    <div class="form-group">
+                        <label for="fullName">Full Legal Name*</label>
+                        <input type="text" id="fullName" name="fullName">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="dob" id="mylabel">Date of Birth*</label>
+                            <div class="dob-container">
+                                <div class="date-input-wrapper">
+                                    <input type="text" class="date">
+                                    <span class="text-content">DD</span>
+                                    <span class="slash-content">/</span>
+                                    <span class="text-content">MM</span>
+                                    <span class="slash-content">/</span>
+                                    <span class="text-content">YYYY</span>
+                                </div>
+                                <img src="./assets//calendar.png" alt="calendar" class="calendar-content">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="medicalNumber" for="medicalNumber">Medical Number (if known)</label>
+                            <input type="number" id="medicalNumber" name="medicalNumber" pattern="[0-9]"
+                                inputmode="numeric">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number*</label>
+                            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="13"
+                                inputmode="numeric">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address*</label>
+                            <input type="email" id="email" name="email"
+                                pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Address*</label>
+                    </div>
+                </div>
+                <div class="info-container">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="street">Street*</label>
+                            <input type="text" id="street" name="street">
+                        </div>
+                        <div class="form-group">
+                            <label for="city">City/Suburb</label>
+                            <input type="text" id="city" name="city">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="state">State*</label>
+                            <input type="text" id="state" name="state">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="zip">Zip/Postal Code*</label>
+                            <input type="text" id="zip" name="zip" pattern="[0-9]{6}" inputmode="numeric" maxlength="6">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="country">Country*</label>
+                        <input type="text" id="country" name="country">
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
